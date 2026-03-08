@@ -3,7 +3,7 @@
 A Machine Learning based web application that classifies sports personalities from images using Computer Vision techniques.
 The system allows users to upload an image and predicts which sports person it belongs to along with probability scores.
 
-## 🚀 Features
+##  Features
 
 - Upload an image of a sports personality
 - Detect faces using OpenCV
@@ -11,7 +11,7 @@ The system allows users to upload an image and predicts which sports person it b
 - Classify the sports person using a trained machine learning model
 - Display prediction results with probability scores
 
-## 🧠 Sports Personalities Supported
+##  Sports Personalities Supported
 
 - Lionel Messi
 - Maria Sharapova
@@ -19,7 +19,7 @@ The system allows users to upload an image and predicts which sports person it b
 - Serena Williams
 - Virat Kohli
 
-## 🔍 Project Workflow
+##  Project Workflow
 
 1. User uploads an image through the web interface
 2. Face detection and preprocessing using OpenCV
@@ -27,7 +27,7 @@ The system allows users to upload an image and predicts which sports person it b
 4. Machine learning model predicts the sports personality
 5. Prediction results with probability scores are displayed
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - Python
 - OpenCV
@@ -37,5 +37,3 @@ The system allows users to upload an image and predicts which sports person it b
 - HTML
 - CSS
 - JavaScript
-
-## 📂 Project Structure
